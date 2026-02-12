@@ -5,3 +5,7 @@ Here we capture reports generated using `idc-claude-skill`, since those are help
 * [Colorectal Cancer Radiology Images in NCI Imaging Data Commons](claude_report_colorectal_cancer_idc.md)
 * [Clinical Data and Age Analysis in NCI Imaging Data Commons](claude_report_clinical_data.md)
 * [Comparative Analysis: IDC vs MIDRC](claude_report_idc_vs_midrc.md)
+
+# Tools created using `idc-claude-skill`
+
+* [idc-mosaic](https://github.com/fedorov/idc-mosaic) interactive website highlighting the variety of images available in IDC
